@@ -1,0 +1,59 @@
+body {
+    background-color:lightyellow;
+    color: whitesmoke;
+}
+
+.resume {
+    background-color: deepskyblue;
+    color: lightgoldenrodyellow;
+}
+
+.header {
+    background-color:yellowgreen;
+    color: lavenderblush;
+}
+
+.header h1 {
+    background-color:pink;
+    color: lightgreen;
+}
+
+.header p {
+    background-color:palevioletred;
+    color: lightcyan;
+}
+
+.section {
+    background-color:lightpink;
+    color: palevioletred;
+}
+
+.section h2 {
+    background-color:moccasin;
+    color: red;
+}
+
+.item h3 {
+    background-color:lightskyblue;
+    color: white;
+}
+
+.item p {
+    background-color:snow;
+    color:lightyellow;
+}
+
+.item span {
+    background-color:thistle;
+    color:lightcoral;
+}
+
+.skills {
+    background-color:navajowhite;
+    color:black;
+}
+
+.skills li {
+    background-color:seashell;
+    color: lightsalmon;
+}
